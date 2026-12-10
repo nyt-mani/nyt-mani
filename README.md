@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="banner.svg" alt="Inam Ur Rehman — Graphic Designer and Aspiring Developer" width="100%">
+<img src="banner.svg" alt="Inam Ur Rehman | Graphic Designer and Aspiring Developer" width="100%">
 
 <a href="https://github.com/fatalerror-404-app">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&pause=1600&color=E10600&center=true&vCenter=true&width=560&height=32&lines=Graphic+Designer+%C3%97+Aspiring+Developer;Python+%C2%B7+C%2B%2B+%C2%B7+HTML+%C2%B7+CSS;Design+with+intent.+Code+with+curiosity." alt="Animated text: Graphic Designer and Aspiring Developer. Python, C++, HTML, CSS. Design with intent, code with curiosity.">
@@ -62,11 +62,11 @@ Design taught me to care about the details people feel without noticing. Program
 
 > Suggested learning directions based on my interests — I'll update this list as my path becomes clearer.
 
-- **Data structures & algorithms** — stronger problem-solving foundations in Python and C++
-- **Git & collaborative workflows** — branching, pull requests, and a clean commit history
-- **Responsive, accessible web design** — taking HTML and CSS toward production-quality interfaces
-- **Software design principles** — structuring code so it stays readable as projects grow
-- **Bridging design and code** — implementing visual ideas faithfully in the browser
+- **Data structures & algorithms:** stronger problem-solving foundations in Python and C++
+- **Git & collaborative workflows:** branching, pull requests, and a clean commit history
+- **Responsive, accessible web design:** taking HTML and CSS toward production-quality interfaces
+- **Software design principles:** structuring code so it stays readable as projects grow
+- **Bridging design and code:** implementing visual ideas faithfully in the browser
 
 <br>
 
