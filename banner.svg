@@ -42,7 +42,7 @@
   <!-- Role -->
   <text x="600" y="218" text-anchor="middle" fill="#BDBDBD"
         font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace"
-        font-size="17" letter-spacing="5">GRAPHIC DESIGNER &amp; ASPIRING DEVELOPER</text>
+        font-size="17" letter-spacing="5">ASPIRING DEVELOPER</text>
 
   <!-- Tagline -->
   <text x="600" y="254" text-anchor="middle" fill="#8A8A8A"
